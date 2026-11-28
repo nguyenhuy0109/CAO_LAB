@@ -189,7 +189,16 @@ rostopic echo <topic_name>
 ## Các lệnh cơ bản cho ROS2
 
 ```bash
+# Tạo package mới
+# C++
+ros2 pkg create --build-type ament_cmake <package_name> \ --dependencies rclcpp <add_package>
 
+# Python
+ros2 pkg create --build-type ament_python <
+
+# Build package
+colcon build --packages-select <package_name> --cmake-args -DCMAKE_BUILD_TYPE=Release    # Build package chỉ định
+colcon build    # Build toàn bộ code
 ```
 
 
