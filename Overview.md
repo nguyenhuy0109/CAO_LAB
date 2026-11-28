@@ -93,7 +93,7 @@ flowchart TD
 # Hướng dẫn sử dụng phần mềm mô phỏng
 ## RotorTM
 
-![Uploading image.png…]()
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64c4c634-00e2-49b3-98d7-bd1d5bd85dff" />
 
 
 ### Các lệnh khởi tạo môi trường docker mô phỏng
