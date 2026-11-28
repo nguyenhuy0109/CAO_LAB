@@ -127,6 +127,22 @@ docker run -it --name rotortm_sim \
 
 ```
 
+3) Clone dự án RotorTM vào docker vừa tạo
+
+```bash
+cd src
+git clone https://github.com/arplaboratory/RotorTM.git
+
+cd ..
+
+# Build RÓS
+catkin_make
+
+# Setup environment cho ROS chạy trong docker
+source devel/setup.bash
+```
+
+
 ## MuJoCo
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fceff1f-5476-41a1-afdd-2ba1990e63e9" />
 
