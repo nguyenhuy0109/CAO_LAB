@@ -157,6 +157,9 @@ find /root/catkin_ws/src/RotorTM -name "*.launch"
 # Chạy thử 1 kịch bản
 roslaunch <package_name> <file_name>.launch
 
+# Tìm package ứng với file launch hoặc node
+find /root/catkin_ws/src/RotorTM -name "package.xml" -exec -H "<name>" {} \;
+
 ```
 
 6) Các lệnh sử dụng trong ROS
