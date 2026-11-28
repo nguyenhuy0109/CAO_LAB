@@ -188,44 +188,12 @@ rostopic echo <topic_name>
 # Sử dụng tích hợp ROS2 cho mô phỏng và chạy thực tế
 ## Các lệnh cơ bản cho ROS2
 
-
-
-## Server Mạng
-| Port | Type |
-| --- | --- |
-| 22 | SSH |
-| 80 | Web |
-| 443 | HTTPS |
-| 3306 | MySQL |
-| 8080 | Jupyter |
-
-1) Xem các kết nối hiện tại
 ```bash
-sudo ss -tnp
 
-//
-
-sudo ss -antp # For tcp connection
-
-//
-
-sudo ss -uapn # For UDP connection
 ```
 
-2) Xem các dịch vụ UDP/TCP đang lắng nghe
-```bash
-# For TCP
-sudo ss -ltnp
 
-# For UDP
-sudo ss -lunp
-```
-
-3) Mở dịch vụ port udp trên ubuntu
-```bash
-nc -u -l 9999 # For port 9999
-```
-
+---
 
 # Hướng dẫn sử dụng Jetson Nano
 
@@ -268,3 +236,39 @@ sudo screen /dev/ttyACM0 115200
 ```
 
 ---
+
+# Server Mạng
+| Port | Type |
+| --- | --- |
+| 22 | SSH |
+| 80 | Web |
+| 443 | HTTPS |
+| 3306 | MySQL |
+| 8080 | Jupyter |
+
+1) Xem các kết nối hiện tại
+```bash
+sudo ss -tnp
+
+//
+
+sudo ss -antp # For tcp connection
+
+//
+
+sudo ss -uapn # For UDP connection
+```
+
+2) Xem các dịch vụ UDP/TCP đang lắng nghe
+```bash
+# For TCP
+sudo ss -ltnp
+
+# For UDP
+sudo ss -lunp
+```
+
+3) Mở dịch vụ port udp trên ubuntu
+```bash
+nc -u -l 9999 # For port 9999
+```
