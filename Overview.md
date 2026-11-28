@@ -142,6 +142,36 @@ catkin_make
 source devel/setup.bash
 ```
 
+4) Cấu hình tự động source ROS cho container
+```bash
+echo "source /opt/rós/noetic/setup.bash" >> ~/.bashrc
+echo "source /root/catkin_ws/devel/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+
+5) Bát đầu mô phỏng
+```bash
+# Tìm các file tự động chạy mô phỏng (launch)
+find /root/catkin_ws/src/RotorTM -name "*.launch"
+
+# Chạy thử 1 kịch bản
+roslaunch <package_name> <file_name>.launch
+
+```
+
+6) Các lệnh sử dụng trong ROS
+```bash
+# Đăng nhập vào cùng container
+docker exec -it rotortm_sim bash
+
+# Xem các topic
+rostopic list
+
+# Xem trực tiếp số liệu của một topic
+rostopic echo <topic_name>
+
+```
+
 
 ## MuJoCo
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fceff1f-5476-41a1-afdd-2ba1990e63e9" />
