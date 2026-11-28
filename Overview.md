@@ -93,6 +93,40 @@ flowchart TD
 # Hướng dẫn sử dụng phần mềm mô phỏng
 ## RotorTM
 
+### Các lệnh khởi tạo môi trường docker mô phỏng
+
+1) Khởi tạo docker
+
+```bash
+# Kiểm tra xem docker tồn tại chưa
+groups
+
+# Kiểm tra xem images rotortm đã tồn tại chưa
+docker ps -a
+
+# Nếu image chưa tồn tại thì build lại
+
+# Khởi tạo môi trường docker
+newgrp docker        # Phải chạy lại mỗi khi mở terminal mới
+
+xhost +local:docker
+docker start -ai rotortm_sim
+
+```
+2) Khởi tạo container chứa rotorTM
+
+```bash
+docker run -it --name rotortm_sim \
+  --net=host \
+  -e DISPLAY=$DISPLAY \
+  -e QT_X11_NO_MITSHM=1 \
+  -v /tmp/.X11-unix:/tmp/.X11-unix:rw \
+  -v ~/rotortm_ws/src:/root/catkin_ws/src \
+  --device /dev/dri \
+  rotortm:noetic bash
+
+```
+
 ## MuJoCo
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fceff1f-5476-41a1-afdd-2ba1990e63e9" />
 
