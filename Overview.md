@@ -84,14 +84,101 @@ flowchart TD
 - Mo phong dong hoc + dieu khien bang cac node Ros1 bang Python
 
 ### MuJoCo
-- Su dung thu vien tinh toan vat li viet bang C/C++
-- MuJoCo la mot thu vien: Chuong trinh nam giu vong lap chinh, con MuJoCo chi dong vai tro nhu mot ham toan hoc. Moi chu ki thoi gian, code day lenh dieu khien vao va goi ham mj_step() de MuJoCo tinh ra trang thai vat li tiep theo.
+- Sử dụng thư viện tính toán vật lí viết bằng C/C++, được compile ra thư viện .o
+- MuJoCo là một thư viện: Chương trình nằm trong vòng lặp chính, còn MuJoCo chỉ đóng vai trò như một hàm toán học. Mỗi chu kì thời gian, code đẩy lệnh điều khiển vào và gọi hàm mj_step() để MuJoCo tính ra trạng thái vật lí tiếp theo.
 
 
 
 
-# Huong dan su dung phan mem mo phogn
+# Hướng dẫn sử dụng phần mềm mô phỏng
 ## RotorTM
 
 ## MuJoCo
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fceff1f-5476-41a1-afdd-2ba1990e63e9" />
+
+
+---
+
+# Sử dụng tích hợp ROS2 cho mô phỏng và chạy thực tế
+## Các lệnh cơ bản cho ROS2
+
+
+
+## Server Mạng
+| Port | Type |
+| --- | --- |
+| 22 | SSH |
+| 80 | Web |
+| 443 | HTTPS |
+| 3306 | MySQL |
+| 8080 | Jupyter |
+
+1) Xem các kết nối hiện tại
+```bash
+sudo ss -tnp
+
+//
+
+sudo ss -antp # For tcp connection
+
+//
+
+sudo ss -uapn # For UDP connection
+```
+
+2) Xem các dịch vụ UDP/TCP đang lắng nghe
+```bash
+# For TCP
+sudo ss -ltnp
+
+# For UDP
+sudo ss -lunp
+```
+
+3) Mở dịch vụ port udp trên ubuntu
+```bash
+nc -u -l 9999 # For port 9999
+```
+
+
+# Hướng dẫn sử dụng Jetson Nano
+
+## Kết nối terminal thông qua laptop bằng UART/SSH
+
+### UART
+
+1) Windows
+```bash
+# Kiểm tra Port USB khả dụng
+Get-CimInstance Win32_SerialPort
+
+# Cài đặt putty để kết nối terminal
+# Kiểm tra xem có putty chưa
+where.exe putty
+# Install
+winget install PuTTY.PuTTY
+
+# Khởi chạy PuTTY
+putty.exe -serial COM4 -sercfg 115200,8,n,1,N
+```
+
+2) Ubuntu/MacOS
+```bash
+# Kiểm tra port
+ls /dev/ttyACM*
+
+# Kết nối thông qua screen
+# Nếu chưa có thì install
+sudo apt update
+sudo apt install screen
+
+# Kết nối
+sudo screen /dev/ttyACM0 115200
+```
+
+3) Setup mạng và active ssh
+```bash
+
+```
+
+---
