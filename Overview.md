@@ -93,6 +93,9 @@ flowchart TD
 # Hướng dẫn sử dụng phần mềm mô phỏng
 ## RotorTM
 
+![Uploading image.png…]()
+
+
 ### Các lệnh khởi tạo môi trường docker mô phỏng
 
 1) Khởi tạo docker
