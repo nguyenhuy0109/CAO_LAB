@@ -1,0 +1,74 @@
+{
+  "files": [
+    {
+      "name": "README_VI.md",
+      "size_bytes": 11264,
+      "sha256": "5868450765e39fd32ce19d9918698b516324776f422a92db22758a965b2ecbb7"
+    },
+    {
+      "name": "build_engine.py",
+      "size_bytes": 3690,
+      "sha256": "61717484b538434d034859f79caa2d6097bdaff9b4851888fec34cbbad8b99a2"
+    },
+    {
+      "name": "camera_gst.py",
+      "size_bytes": 3367,
+      "sha256": "6547f1a57f322607f4c7dc5a72e658cf420d37e0ae4a2f160d95e5d5f7d77b10"
+    },
+    {
+      "name": "detection.py",
+      "size_bytes": 2662,
+      "sha256": "543dfb5b1493de8e49adf41311ce954ba04281809857af3bc20393dfe544d5f9"
+    },
+    {
+      "name": "drone.labels.json",
+      "size_bytes": 10,
+      "sha256": "e01f95140b38f8c47ddb87b25a47ab00ee2c80885abe2c4e4341e187b27aa365"
+    },
+    {
+      "name": "drone_modfix.onnx",
+      "size_bytes": 59191858,
+      "sha256": "c55b6b8461184f18c8b4e2477642c56b4e3214768298037157c004894f186c1f"
+    },
+    {
+      "name": "original_model_info.json",
+      "size_bytes": 1886,
+      "sha256": "fce11a88788d5ad19bd986cf9f6e1a7761569c0f29e8a65c6a99a098750793be"
+    },
+    {
+      "name": "patch_model_on_pc.py",
+      "size_bytes": 3367,
+      "sha256": "7f46451b229c98296566abce22690f277c07222b50463c32d9f3d0359dec9d67"
+    },
+    {
+      "name": "preview.py",
+      "size_bytes": 4492,
+      "sha256": "46a2f60f0d19cd4adaa5087ab436fe4e65745bdbbadd87ef7fd1fdc68a5a2d25"
+    },
+    {
+      "name": "run_jetbot.py",
+      "size_bytes": 10852,
+      "sha256": "73053127beaecb72d45b2600fbf78982c57db471f19baf1bcd7161581ac6f516"
+    },
+    {
+      "name": "smoke_test.jpg",
+      "size_bytes": 24005,
+      "sha256": "ed322e8056459e68016207b1150d2d00128503852d8ea083b9eff9ce9a2b8259"
+    },
+    {
+      "name": "test_cpu.py",
+      "size_bytes": 2117,
+      "sha256": "95f26444fd789a42301a72cca61244434be6f377805c2595d5a985dd733814cb"
+    },
+    {
+      "name": "validate_on_pc.py",
+      "size_bytes": 3852,
+      "sha256": "d12ef2eaf0020e10e7cb3b2a704cd4cdf3a1b96646090150bf91c7725b548a81"
+    },
+    {
+      "name": "validation_cpu.json",
+      "size_bytes": 1536,
+      "sha256": "e77b9e770b4128a70de26d8093f48a06b3449bc733e2ffe4d395feb4be4f1c29"
+    }
+  ]
+}

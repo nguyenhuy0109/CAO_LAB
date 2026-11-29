@@ -1,0 +1,57 @@
+{
+  "backend": "ONNX Runtime CPU x86_64; NOT Jetson TensorRT",
+  "onnx": "1.16.2",
+  "onnxruntime": "1.20.1",
+  "original_sha256": "4ae8abfb01349c8a638b33878bf733c3079600b4a7cd2373efdd4a705e28b9c3",
+  "patched_sha256": "c55b6b8461184f18c8b4e2477642c56b4e3214768298037157c004894f186c1f",
+  "onnx_checker": "passed for both files",
+  "all_291_weight_initializers_byte_identical": true,
+  "changed_nodes": [
+    [
+      "/model.29/Mod",
+      "Mod",
+      "Constant"
+    ]
+  ],
+  "cases": [
+    {
+      "case": "uniform_gray",
+      "output_shape": [
+        1,
+        300,
+        6
+      ],
+      "all_finite": true,
+      "exact_cpu_output_values": true,
+      "max_abs_output_difference": 0.0,
+      "max_confidence": 0.00023189187049865723
+    },
+    {
+      "case": "random_seed_2026",
+      "output_shape": [
+        1,
+        300,
+        6
+      ],
+      "all_finite": true,
+      "exact_cpu_output_values": true,
+      "max_abs_output_difference": 0.0,
+      "max_confidence": 0.00037670135498046875
+    },
+    {
+      "case": "geometric_smoke_image",
+      "output_shape": [
+        1,
+        300,
+        6
+      ],
+      "all_finite": true,
+      "exact_cpu_output_values": true,
+      "max_abs_output_difference": 0.0,
+      "max_confidence": 0.0031028687953948975,
+      "detections_above_0_25_after_clipping": []
+    }
+  ],
+  "test_purpose": "Numerical equivalence of the compatibility patch on synthetic inputs; no drone accuracy claim",
+  "jetson_parser_build_fp16_camera_fps": "not tested; pending on user hardware"
+}

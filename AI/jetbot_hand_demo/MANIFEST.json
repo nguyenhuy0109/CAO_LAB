@@ -1,0 +1,74 @@
+{
+  "LICENSE_MODEL_APACHE_2.0.txt": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "MODEL_SOURCE.md": {
+    "bytes": 2183,
+    "sha256": "8533eb18b1409ffb584cca7bd33f9641138cb9d714d816de64a3082161460e00"
+  },
+  "README_VI.md": {
+    "bytes": 7848,
+    "sha256": "ed903cc199ddbdd0e9795c532721323fff6a8571da99b0ea5719188c1f9555e3"
+  },
+  "build_engine.py": {
+    "bytes": 3051,
+    "sha256": "a9efad80c60ce0d1c0f03915f2b8524ad1ca247c4f087b154b3ca7ac3cc2bc50"
+  },
+  "camera_gst.py": {
+    "bytes": 3367,
+    "sha256": "6547f1a57f322607f4c7dc5a72e658cf420d37e0ae4a2f160d95e5d5f7d77b10"
+  },
+  "detection.py": {
+    "bytes": 3646,
+    "sha256": "04c1b815c4858d521fc2d37b7949ef3aa76dcea6102a5570d3098dd05d6333cd"
+  },
+  "export_on_pc.py": {
+    "bytes": 3044,
+    "sha256": "cb5277bc1ed2fa7a15e64e811f02655e5185bfafe3b5005914ab705e88af73ca"
+  },
+  "hand_yolov8n.pt": {
+    "bytes": 6237883,
+    "sha256": "3991202eb69e9ddcb3b9ba80cdeb41e734ffaf844403d6c9f47d515cd88c6f29"
+  },
+  "hand_yolov8n_320.export.json": {
+    "bytes": 329,
+    "sha256": "d00cffb2b0b0d935a11855bc6d4ddb8e472ef3349a79f3231f87f06c8ba95b45"
+  },
+  "hand_yolov8n_320.labels.json": {
+    "bytes": 12,
+    "sha256": "37c6f65a8bb4917c8e8102aa2c0a3af60b14d206f66acf8ae281080f42aa7bbe"
+  },
+  "hand_yolov8n_320.onnx": {
+    "bytes": 12112082,
+    "sha256": "37af16ae7efed2189a0c05cd6a93234ac51c53828b96fff779966e951f8a0985"
+  },
+  "preview.py": {
+    "bytes": 4492,
+    "sha256": "46a2f60f0d19cd4adaa5087ab436fe4e65745bdbbadd87ef7fd1fdc68a5a2d25"
+  },
+  "run_jetbot.py": {
+    "bytes": 10856,
+    "sha256": "6477bd7f091df18d84fdc48d3985a0bce7d247e0d551641dfab861feeb4230f9"
+  },
+  "sample_hands.jpg": {
+    "bytes": 67719,
+    "sha256": "70cbeb38e198c9862202e0979c21a99b40ca980d3e7b250176c85b1636a40f12"
+  },
+  "sample_result_cpu.jpg": {
+    "bytes": 107918,
+    "sha256": "08baff3229b9b64703245444023f5b66b34006c5a377b15a97728f7cf36cdcad"
+  },
+  "test_cpu.py": {
+    "bytes": 4529,
+    "sha256": "2a2b85d9cc87cab2daad2f1dcb330ef7e677097cb8c0bc3cf5133b5c38d6c3c8"
+  },
+  "validate_hand_cpu.py": {
+    "bytes": 4597,
+    "sha256": "92271b7acd855e9fcb2174cb209ac0f7a49df2818cb3ea0af35335932a36f332"
+  },
+  "validation_cpu.json": {
+    "bytes": 1452,
+    "sha256": "1ab2bd619d97d140b1096aab9896a5a4745ab243ef80bb3f0c3d0183d989bd0c"
+  }
+}
