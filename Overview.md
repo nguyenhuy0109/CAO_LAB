@@ -244,6 +244,12 @@ sudo screen /dev/ttyACM0 115200
 
 ```
 
+## Chạy thử model AI nhận diện drone sử dụng YOLOv10 + TensorRT
+
+### Kết quả thử nghiệm nhận diện 1 drone
+![alt text](image.png)
+
+
 ---
 
 # Server Mạng

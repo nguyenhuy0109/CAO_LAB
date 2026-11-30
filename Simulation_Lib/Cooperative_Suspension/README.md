@@ -152,7 +152,25 @@ $$
 \end{equation}
 $$
 
-Let $X_i =[z_{vi}^T, v_{di}^T]^T$ is variable state
+Let $X_i =[z_{vi}^T, v_{di}^T]^T \in R^6$ is variable state:
+
+$$
+\dfrac{d}{dt} X_i = F(X_i) + G(X_i)(\hat{u}_i^{rl} + \Delta_i)
+$$
+with
+$$
+F(X_i) = \begin{bmatrix}
+-M^{-1}(z_{vi} + v_{di}) + M^{-1}l(v_{di}) \\[10pt]
+h_1(v_{di})
+\end{bmatrix}
+$$ 
+and,
+$$
+G(X_i) = \begin{bmatrix}
+-M^{-1} \\[10pt]
+0
+\end{bmatrix}
+$$
 
 $$
 \begin{equation}
